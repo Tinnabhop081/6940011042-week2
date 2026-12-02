@@ -7,15 +7,15 @@
   <input id="price" type="number" placeholder="ราคา"><br>
   <button onclick="save()">บันทึกลงฐานข้อมูล</button>
   <p id="status"></p>
-
+ 
   <!-- (1) ดึงไลบรารี supabase-js จาก CDN -->
-  <script src="https://jsdelivr.net"></script>
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
   <script>
     // (2) ใส่ค่าจาก Supabase (Settings > API Keys)
-    const SUPABASE_URL = "https://pjdyosevpzrplxbqykzz.supabase.co";
-    const SUPABASE_KEY = "sb_publishable_SddWBXovNGbTlCMZgvZ7xw_cjcuDdc0";
+    const SUPABASE_URL = "https://dbjyqktoylsyiqhwsxvs.supabase.co";
+    const SUPABASE_KEY = "sb_publishable_u4bIA6f1AGq-mY42XD7_5w__3tgLCSn";
     const db = supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
-
+ 
     // (3) ฟังก์ชันบันทึกข้อมูลลงตาราง products
     async function save() {
       const msg = document.getElementById("status");
